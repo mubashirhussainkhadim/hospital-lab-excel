@@ -6,6 +6,14 @@ Register patients, book tests and take payment, print receipts, enter results wi
 
 Made with small Pakistani labs in mind: prices in PKR, Healthcare Commission and NTN fields, Sehat Card / Zakat / panel categories, JazzCash and Easypaisa payment modes, an Urdu line on report and receipt headings, and your own logo.
 
+## Screenshots
+
+Printed from the demo file (the lab name and logo are placeholders you replace).
+
+| Patient report | Receipt |
+|---|---|
+| ![Patient report with flags](screenshots/report.png) | ![Receipt with payment and balance](screenshots/receipt.png) |
+
 ## Put your lab's name and logo on it
 
 1. **Settings:** type your lab name, address, phone, tagline and registration number. They print on every report and receipt.
