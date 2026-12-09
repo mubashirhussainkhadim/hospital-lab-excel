@@ -1,8 +1,15 @@
 # Hospital Lab Manager (Excel)
 
-A free laboratory management system that lives in one Excel file. No macros, no install, no internet, no account.
+A free laboratory management system that lives in one Excel file: pathology and diagnostic lab software for a small lab, with patient report format, billing, QC and reagent inventory. No macros, no install, no internet, no account.
 
 Register patients, book tests and take payment, print receipts, enter results with automatic flags, print patient reports, track quality control, reagents and expenses, and see the day's figures on a dashboard.
+
+Made with small Pakistani labs in mind: prices in PKR, Healthcare Commission and NTN fields, Sehat Card / Zakat / panel categories, JazzCash and Easypaisa payment modes, an Urdu line on report and receipt headings, and your own logo.
+
+## Put your lab's name and logo on it
+
+1. **Settings:** type your lab name, address, phone, tagline and registration number. They print on every report and receipt.
+2. **Report** and **Receipt** sheets: right-click the round "YOUR LOGO HERE" picture, choose **Change Picture** and pick your logo (PNG or JPG, square works best). Do it once on each sheet. `logo-placeholder.png` is the picture it ships with.
 
 ## Two files
 
